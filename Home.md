@@ -1,4 +1,4 @@
-sargraphjs: Create graphs from systat sadf output using google charts 
+sargraphjs: Create graphs from systat sadf using javascript
 -----
 Santiago Velasco( sargraphjs"A-MAIL-SIGN"sanxiago.com )
 
